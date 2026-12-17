@@ -1,22 +1,16 @@
-export {
-  approveEquipmentOrder,
-  confirmCertificationCompliance,
-  dispatchEquipment,
-  settleInvoice,
-  verifySanctionsScreening,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  CertificationCompliance,
-  CounterpartyDiligence,
-  EquipmentCatalogEntry,
-  EquipmentDispatch,
-  EquipmentOrder,
-  InvoiceSettlement,
+  RepositoryAnchor,
+  Isic4653ConceptNode,
+  Isic4653CrosswalkEdge,
+  Isic4653Receipt,
+  Isic4653SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
